@@ -56,11 +56,11 @@ com.example.helloworld.app-constraintlayout-2.0.1-54 C:\Users\R\.gradle\caches\9
 com.example.helloworld.app-annotation-experimental-1.4.1-55 C:\Users\R\.gradle\caches\9.0.0\transforms\f41f9d08106356c98c9b9ec35009b51b\transformed\annotation-experimental-1.4.1\res
 com.example.helloworld.app-ui-geometry-release-56 C:\Users\R\.gradle\caches\9.0.0\transforms\f8e1cf7672159947f324958a8ced4e1d\transformed\ui-geometry-release\res
 com.example.helloworld.app-ui-util-release-57 C:\Users\R\.gradle\caches\9.0.0\transforms\fbaae53c1b9f9b200f438f30e5200a7c\transformed\ui-util-release\res
-com.example.helloworld.app-pngs-58 D:\Documents\joki\Hello World\app\build\generated\res\pngs\debug
-com.example.helloworld.app-resValues-59 D:\Documents\joki\Hello World\app\build\generated\res\resValues\debug
-com.example.helloworld.app-updated_navigation_xml-60 D:\Documents\joki\Hello World\app\build\generated\updated_navigation_xml\debug
-com.example.helloworld.app-packageDebugResources-61 D:\Documents\joki\Hello World\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.helloworld.app-packageDebugResources-62 D:\Documents\joki\Hello World\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.helloworld.app-debug-63 D:\Documents\joki\Hello World\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.helloworld.app-debug-64 D:\Documents\joki\Hello World\app\src\debug\res
-com.example.helloworld.app-main-65 D:\Documents\joki\Hello World\app\src\main\res
+com.example.helloworld.app-pngs-58 D:\Documents\joki\Hello World - app\app\build\generated\res\pngs\debug
+com.example.helloworld.app-resValues-59 D:\Documents\joki\Hello World - app\app\build\generated\res\resValues\debug
+com.example.helloworld.app-updated_navigation_xml-60 D:\Documents\joki\Hello World - app\app\build\generated\updated_navigation_xml\debug
+com.example.helloworld.app-packageDebugResources-61 D:\Documents\joki\Hello World - app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.helloworld.app-packageDebugResources-62 D:\Documents\joki\Hello World - app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.helloworld.app-debug-63 D:\Documents\joki\Hello World - app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.helloworld.app-debug-64 D:\Documents\joki\Hello World - app\app\src\debug\res
+com.example.helloworld.app-main-65 D:\Documents\joki\Hello World - app\app\src\main\res

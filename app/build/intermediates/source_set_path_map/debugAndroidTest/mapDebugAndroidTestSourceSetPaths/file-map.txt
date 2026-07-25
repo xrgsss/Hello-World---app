@@ -1,0 +1,39 @@
+com.example.helloworld.test.app-ui-unit-release-0 C:\Users\R\.gradle\caches\9.0.0\transforms\016a660816032a7ad5b0a4cf8c89c35f\transformed\ui-unit-release\res
+com.example.helloworld.test.app-activity-compose-1.10.0-1 C:\Users\R\.gradle\caches\9.0.0\transforms\019b319668bcd086472361457beb0d7c\transformed\activity-compose-1.10.0\res
+com.example.helloworld.test.app-lifecycle-viewmodel-ktx-2.8.7-2 C:\Users\R\.gradle\caches\9.0.0\transforms\01d7d872d414ba6ad2b26cafdea61096\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.example.helloworld.test.app-customview-poolingcontainer-1.0.0-3 C:\Users\R\.gradle\caches\9.0.0\transforms\05cb70898590058a2219a1c28230425d\transformed\customview-poolingcontainer-1.0.0\res
+com.example.helloworld.test.app-lifecycle-runtime-release-4 C:\Users\R\.gradle\caches\9.0.0\transforms\0ce7e0b8c88a8c971b7f7dbbcd2b1bb9\transformed\lifecycle-runtime-release\res
+com.example.helloworld.test.app-activity-ktx-1.10.0-5 C:\Users\R\.gradle\caches\9.0.0\transforms\24625eb718217c05a1b4c29ee7eb9b19\transformed\activity-ktx-1.10.0\res
+com.example.helloworld.test.app-lifecycle-runtime-ktx-release-6 C:\Users\R\.gradle\caches\9.0.0\transforms\2b7955dc85aca88ca8b1db5cbccdc80f\transformed\lifecycle-runtime-ktx-release\res
+com.example.helloworld.test.app-profileinstaller-1.4.0-7 C:\Users\R\.gradle\caches\9.0.0\transforms\2d331cd20daeebd93d20b2eb639a581c\transformed\profileinstaller-1.4.0\res
+com.example.helloworld.test.app-emoji2-1.3.0-8 C:\Users\R\.gradle\caches\9.0.0\transforms\3f6f2640c701dce1d7bdb53a5d1990de\transformed\emoji2-1.3.0\res
+com.example.helloworld.test.app-lifecycle-livedata-core-2.8.7-9 C:\Users\R\.gradle\caches\9.0.0\transforms\418f1af7b6c38257ab05ea9b89cf797d\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.helloworld.test.app-ui-release-10 C:\Users\R\.gradle\caches\9.0.0\transforms\49b5bf0f5ae7892e201287578bd51985\transformed\ui-release\res
+com.example.helloworld.test.app-graphics-path-1.0.1-11 C:\Users\R\.gradle\caches\9.0.0\transforms\4a2b9464c9b4d717d869365d2fa841a0\transformed\graphics-path-1.0.1\res
+com.example.helloworld.test.app-lifecycle-viewmodel-release-12 C:\Users\R\.gradle\caches\9.0.0\transforms\5dc230559144b147af653c9783fed49d\transformed\lifecycle-viewmodel-release\res
+com.example.helloworld.test.app-activity-1.10.0-13 C:\Users\R\.gradle\caches\9.0.0\transforms\5f2802e01bd8c80ef924e889f0446822\transformed\activity-1.10.0\res
+com.example.helloworld.test.app-savedstate-ktx-1.2.1-14 C:\Users\R\.gradle\caches\9.0.0\transforms\654d8df1f9ec37191d9c91f8569f6e26\transformed\savedstate-ktx-1.2.1\res
+com.example.helloworld.test.app-runtime-release-15 C:\Users\R\.gradle\caches\9.0.0\transforms\6755a5e8d4129b29d154fb3f7f06b165\transformed\runtime-release\res
+com.example.helloworld.test.app-core-runtime-2.2.0-16 C:\Users\R\.gradle\caches\9.0.0\transforms\79b20ee253f04196adb3672c08dc2ec5\transformed\core-runtime-2.2.0\res
+com.example.helloworld.test.app-lifecycle-runtime-compose-release-17 C:\Users\R\.gradle\caches\9.0.0\transforms\7e6cb65867f1e27eb9e5a50d88dfdbf1\transformed\lifecycle-runtime-compose-release\res
+com.example.helloworld.test.app-runtime-saveable-release-18 C:\Users\R\.gradle\caches\9.0.0\transforms\84d22e52f86ada9ac8568d3370f80482\transformed\runtime-saveable-release\res
+com.example.helloworld.test.app-ui-test-release-19 C:\Users\R\.gradle\caches\9.0.0\transforms\8b24a01429741195d8d7f603badc0728\transformed\ui-test-release\res
+com.example.helloworld.test.app-core-1.6.1-20 C:\Users\R\.gradle\caches\9.0.0\transforms\ab8b25c9ab2e9537ae2a07bb939ee6a1\transformed\core-1.6.1\res
+com.example.helloworld.test.app-tracing-1.2.0-21 C:\Users\R\.gradle\caches\9.0.0\transforms\c0ba5d153cb852f77d28c137daefd3dc\transformed\tracing-1.2.0\res
+com.example.helloworld.test.app-core-ktx-1.15.0-22 C:\Users\R\.gradle\caches\9.0.0\transforms\c74b19373550d23dd46e34866ec3b05b\transformed\core-ktx-1.15.0\res
+com.example.helloworld.test.app-ui-test-junit4-release-23 C:\Users\R\.gradle\caches\9.0.0\transforms\c89c87f753aeae5703177092a628aa77\transformed\ui-test-junit4-release\res
+com.example.helloworld.test.app-savedstate-1.2.1-24 C:\Users\R\.gradle\caches\9.0.0\transforms\cb8ddf66bf85bf78108d14c3a3f6772b\transformed\savedstate-1.2.1\res
+com.example.helloworld.test.app-ui-graphics-release-25 C:\Users\R\.gradle\caches\9.0.0\transforms\cbba531c3c21b9e4b0cc83f50fdb4d2f\transformed\ui-graphics-release\res
+com.example.helloworld.test.app-startup-runtime-1.1.1-26 C:\Users\R\.gradle\caches\9.0.0\transforms\ce0e569471da736ff315b0e262fd1467\transformed\startup-runtime-1.1.1\res
+com.example.helloworld.test.app-lifecycle-viewmodel-savedstate-2.8.7-27 C:\Users\R\.gradle\caches\9.0.0\transforms\d663bcbd85292c5051bb82c243a38f9f\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.helloworld.test.app-ui-text-release-28 C:\Users\R\.gradle\caches\9.0.0\transforms\dffb2020629a4907cd9ad214512219b8\transformed\ui-text-release\res
+com.example.helloworld.test.app-lifecycle-process-2.8.7-29 C:\Users\R\.gradle\caches\9.0.0\transforms\e175aeb25697b3889f10027831132998\transformed\lifecycle-process-2.8.7\res
+com.example.helloworld.test.app-core-1.15.0-30 C:\Users\R\.gradle\caches\9.0.0\transforms\e6ed81f0b1080b4cf27156b22895ee7b\transformed\core-1.15.0\res
+com.example.helloworld.test.app-annotation-experimental-1.4.1-31 C:\Users\R\.gradle\caches\9.0.0\transforms\f41f9d08106356c98c9b9ec35009b51b\transformed\annotation-experimental-1.4.1\res
+com.example.helloworld.test.app-ui-geometry-release-32 C:\Users\R\.gradle\caches\9.0.0\transforms\f8e1cf7672159947f324958a8ced4e1d\transformed\ui-geometry-release\res
+com.example.helloworld.test.app-ui-util-release-33 C:\Users\R\.gradle\caches\9.0.0\transforms\fbaae53c1b9f9b200f438f30e5200a7c\transformed\ui-util-release\res
+com.example.helloworld.test.app-androidTest-34 D:\Documents\joki\Hello World - app\app\build\generated\res\resValues\androidTest\debug
+com.example.helloworld.test.app-updated_navigation_xml-35 D:\Documents\joki\Hello World - app\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.helloworld.test.app-mergeDebugAndroidTestResources-36 D:\Documents\joki\Hello World - app\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.helloworld.test.app-mergeDebugAndroidTestResources-37 D:\Documents\joki\Hello World - app\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.helloworld.test.app-debugAndroidTest-38 D:\Documents\joki\Hello World - app\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
