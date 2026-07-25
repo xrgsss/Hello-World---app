@@ -1,0 +1,17 @@
+[33mcommit 5432af9025ecbbce71bf3eb0cb1daebbe64a7190[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: xrgsss <pelisaelek@gmail.com>
+Date:   Sat Jul 25 14:09:40 2026 +0700
+
+    Remove large hprof file
+
+ java_pid19400.hprof | Bin [31m774773712[m -> [32m0[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 6a1112973a3ea0a2a92224de559ba928ea63586f[m
+Author: xrgsss <pelisaelek@gmail.com>
+Date:   Sat Jul 25 14:02:45 2026 +0700
+
+    first commit
+
+ java_pid19400.hprof | Bin [31m0[m -> [32m774773712[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)

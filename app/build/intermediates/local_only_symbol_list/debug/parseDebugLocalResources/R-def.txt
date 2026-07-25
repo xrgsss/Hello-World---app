@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string button_greet
+string greeting_subtitle
+string greeting_title
+string input_hint
+style Theme.HelloWorld
